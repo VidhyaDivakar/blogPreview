@@ -56,8 +56,7 @@ Once deployed, you can share your solution with others by sending the **URL of y
 
 You can also share the repository link so others can see your code and learn from your implementation.
 
-
-## Relections
+## Reflections
 
 What challenges did you encounter when aligning your code with the design specifications?
 
